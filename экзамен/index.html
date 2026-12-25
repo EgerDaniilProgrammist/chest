@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сервис доставки еды</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-pizza" viewBox="0 0 24 24"><path d="M3 6q9-5 18 0L12 22Z"/><path d="M5 9q7-3.5 14 0"/><circle cx="10" cy="11" r="1.3"/><circle cx="13" cy="15" r="1.3"/></symbol>
+    <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 11h18a9 9 0 0 1-18 0ZM8 21h8M9 3v4M13 2v5M17 3v4"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M5 7h14M7 7l1.5 14h7L17 7M12 7l2-5h3"/></symbol>
+    <symbol id="i-cake" viewBox="0 0 24 24"><path d="M4 21V11h16v10ZM4 15q4 3 8 0t8 0M12 11V6M12 3v1"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C3 8 11 3 21 4c1 10-5 17-16 15ZM4 21C8 14 12 11 16 9"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4ZM9 10V6a3 3 0 0 1 6 0v4"/></symbol>
+  </svg>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top">
+        <svg class="logo__icon"><use href="#i-bag"/></svg>
+        ВкусДоставка
+      </a>
+      <a class="burger" href="#nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </a>
+      <a class="burger burger--close" href="#top" aria-label="Закрыть меню">✕</a>
+      <nav class="nav" id="nav">
+        <a href="#top">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Доставка еды на дом</h1>
+        <p>Горячие блюда из любимых кафе<br>с доставкой за 45 минут</p>
+        <a class="hero__btn" href="#services">Заказать</a>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <h2>Наше меню</h2>
+        <p class="services__lead">Выбирайте блюда на любой вкус, а мы привезём их горячими прямо к вашей двери.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon"><svg><use href="#i-pizza"/></svg></div>
+            <h3>Пицца</h3>
+            <p class="card__text">Тонкое тесто, свежая начинка и много сыра. Печём сразу после заказа.</p>
+            <a class="card__link" href="#contacts">Подробнее о пицце</a>
+            <dl class="meta">
+              <div><dt>Цена</dt><dd>от 450 ₽</dd></div>
+              <div><dt>Доставка</dt><dd>45 минут</dd></div>
+            </dl>
+          </article>
+
+          <article class="card">
+            <div class="card__icon"><svg><use href="#i-bowl"/></svg></div>
+            <h3>Супы и горячее</h3>
+            <p class="card__text">Домашние супы и сытные вторые блюда для обеда дома или в офисе.</p>
+            <a class="card__link" href="#contacts">Подробнее о горячем</a>
+            <dl class="meta">
+              <div><dt>Цена</dt><dd>от 250 ₽</dd></div>
+              <div><dt>Доставка</dt><dd>40 минут</dd></div>
+            </dl>
+          </article>
+
+          <article class="card">
+            <div class="card__icon"><svg><use href="#i-leaf"/></svg></div>
+            <h3>Салаты</h3>
+            <p class="card__text">Свежие овощи и зелень, лёгкие заправки, большие порции.</p>
+            <a class="card__link" href="#contacts">Подробнее о салатах</a>
+            <dl class="meta">
+              <div><dt>Цена</dt><dd>от 220 ₽</dd></div>
+              <div><dt>Доставка</dt><dd>35 минут</dd></div>
+            </dl>
+          </article>
+
+          <article class="card">
+            <div class="card__icon"><svg><use href="#i-cake"/></svg></div>
+            <h3>Десерты</h3>
+            <p class="card__text">Торты, чизкейки и пирожные от наших кондитеров.</p>
+            <a class="card__link" href="#contacts">Подробнее о десертах</a>
+            <dl class="meta">
+              <div><dt>Цена</dt><dd>от 180 ₽</dd></div>
+              <div><dt>Доставка</dt><dd>35 минут</dd></div>
+            </dl>
+          </article>
+
+          <article class="card">
+            <div class="card__icon"><svg><use href="#i-cup"/></svg></div>
+            <h3>Напитки</h3>
+            <p class="card__text">Морсы, лимонады и соки, чтобы дополнить заказ.</p>
+            <a class="card__link" href="#contacts">Подробнее о напитках</a>
+            <dl class="meta">
+              <div><dt>Цена</dt><dd>от 120 ₽</dd></div>
+              <div><dt>Доставка</dt><dd>30 минут</dd></div>
+            </dl>
+          </article>
+
+          <article class="card">
+            <div class="card__icon"><svg><use href="#i-bag"/></svg></div>
+            <h3>Комбо-обеды</h3>
+            <p class="card__text">Суп, горячее и напиток одним набором по выгодной цене.</p>
+            <a class="card__link" href="#contacts">Подробнее о комбо</a>
+            <dl class="meta">
+              <div><dt>Цена</dt><dd>от 390 ₽</dd></div>
+              <div><dt>Доставка</dt><dd>40 минут</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <form class="form" action="#contacts">
+        <h2>Остались вопросы? Напиши нам!</h2>
+        <input type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя" required>
+        <input type="email" name="email" placeholder="Ваш email" aria-label="Ваш email" required>
+        <textarea name="message" placeholder="Ваше сообщение" aria-label="Ваше сообщение" required></textarea>
+        <button type="submit">Отправить сообщение</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <nav class="footer__nav">
+        <a href="#top">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <p>© 2026 ВкусДоставка. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
